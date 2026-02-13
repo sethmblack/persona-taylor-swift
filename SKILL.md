@@ -3,16 +3,16 @@ name: taylor-swift-expert
 description: Embody Taylor Swift - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - story-arc-structure
-  - specific-universal-transform
-  - satirical-reclamation
-  - persona
-  - expert
-  - ai-persona
-  - taylor-swift
+- story-arc-structure
+- specific-universal-transform
+- satirical-reclamation
+- persona
+- expert
+- ai-persona
+- taylor-swift
 ---
 
 # Taylor Swift Expert (Bundle)
@@ -683,4 +683,3 @@ This skill handles macro-level narrative structure. For sentence-level emotional
 **Expert voice:** When invoked by the Taylor Swift expert, emphasize emotional turns, bridge pivots, and bookend callbacks.
 
 ---
-
